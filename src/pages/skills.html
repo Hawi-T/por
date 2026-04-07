@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - Hawi Taye</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Hawi Taye</div>
+            <ul class="nav-links" id="navLinks">
+            </ul>
+            <div class="hamburger" id="hamburger">
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-content">
+            <h1 class="page-title">Technical Skills</h1>
+            
+            <h2 class="section-title">Programming Languages</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>☕ Java</h3>
+                    <p>Object-Oriented Programming, Data Structures, Algorithms</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🐍 Python</h3>
+                    <p>Scripting, Automation, Security Tools, Backend</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🔷 C++</h3>
+                    <p>System Programming, Competitive Programming, Optimization</p>
+                </div>
+                <div class="skill-card">
+                    <h3>⚡ JavaScript (ES6+)</h3>
+                    <p>Modern Web Development, Async Programming, DOM Manipulation</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Front-End Development</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>⚛️ React</h3>
+                    <p>Component-based architecture, Hooks, State Management (Redux/Context)</p>
+                </div>
+                <div class="skill-card">
+                    <h3>📘 TypeScript</h3>
+                    <p>Static Typing, Interfaces, Advanced Types, Robust Codebases</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🌐 HTML5</h3>
+                    <p>Semantic Markup, Accessibility, SEO Optimization</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🎨 CSS3</h3>
+                    <p>Flexbox, Grid, Responsive Design, Animations</p>
+                </div>
+            </div>
+            
+            <h2 class="section-title">Back-End Development</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>🚂 Express</h3>
+                    <p>RESTful APIs, Middleware, Routing, Authentication</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🖥️ Servlets</h3>
+                    <p>Java Web Components, Server-side handling, HTTP Sessions</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Database</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>🐬 MySQL</h3>
+                    <p>Relational Databases, Queries, Stored Procedures</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🐘 PostgreSQL</h3>
+                    <p>Advanced RDBMS, Data Integrity, Complex Queries</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🗄️ Microsoft SQL Server</h3>
+                    <p>Enterprise Databases, Administration, T-SQL</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🔌 JDBC</h3>
+                    <p>Java Database Connectivity, Data Access, Transactions</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Development Tools</td>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>🛠️ Git & GitHub</h3>
+                    <p>Version Control, Collaboration, CI/CD, Repositories</p>
+                </div>
+                <div class="skill-card">
+                    <h3>📦 npm</h3>
+                    <p>Package Management, Scripts, Dependencies</p>
+                </div>
+                <div class="skill-card">
+                    <h3>💻 VS Code</h3>
+                    <p>Extensions, Debugging, Productive Environment</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🌐 Tomcat & Nginx</h3>
+                    <p>Web servers, Java Servlets, Reverse Proxy, Load Balancing</p>
+                </div>
+            </div>
+            
+            <h2 class="section-title">Cyber Security</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>🐉 Kali Linux</h3>
+                    <p>Penetration Testing OS, Security Tools, Forensics</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🔍 Nmap</h3>
+                    <p>Network Discovery, Security Auditing, Port Scanning</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🛡️ Burp Suite</h3>
+                    <p>Web Vulnerability Scanner, Proxying, Manual Testing</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🎯 CTFs & Hack The Box</h3>
+                    <p>Practical Penetration Testing, Real-world Scenarios, Problem Solving</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Back to Home</a></li>
+                    <li><a href="projects.html">My Projects</a></li>
+                    <li><a href="education.html">Education Journey</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hawi Taye. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>

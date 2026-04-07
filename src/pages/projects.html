@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Hawi Taye</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Hawi Taye</div>
+            <ul class="nav-links" id="navLinks">
+            </ul>
+            <div class="hamburger" id="hamburger">
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-content">
+            <h1 class="page-title">My Projects</h1>
+            
+            <p style="font-size: 1.2rem; text-align: center; margin-bottom: 2rem;">
+                Explore some of my active and past projects ranging from Frontend Web Development to Cybersecurity and Penetration Testing.
+            </p>
+
+            <h2 class="section-title">GitHub Repositories</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                    <div class="project-info">
+                        <h3 class="project-title" style="font-size: 1.5rem; margin-bottom: 1rem;">🌟 Explore My Work on GitHub</h3>
+                        <p class="project-description" style="max-width: 600px; margin: 0 auto 1.5rem auto;">
+                            From secure React frontend applications to Capture The Flag (CTF) security scripts, all of my open-source code and projects are hosted on my GitHub profile. Check out the methodologies and stacks I use.
+                        </p>
+                        <a href="https://github.com/Hawi-T" target="_blank" style="display: inline-block; background: #764ba2; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1rem;">Visit GitHub Profile →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 class="section-title">Focus Areas</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">🔒 Web Penetration Testing</h3>
+                        <p class="project-description">Scripts and assessments using Burp Suite, Nmap, and Kali Linux toolchains to identify and resolve security vulnerabilities.</p>
+                        <a href="https://github.com/Hawi-T" target="_blank" style="color: #764ba2; text-decoration: none;">View on GitHub →</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">🌐 Frontend Applications</h3>
+                        <p class="project-description">Scalable web portals focused on modern React frontends and intuitive user interfaces.</p>
+                        <a href="https://github.com/Hawi-T" target="_blank" style="color: #764ba2; text-decoration: none;">View on GitHub →</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">☕ Java & OOP Software</h3>
+                        <p class="project-description">Object-oriented business logic implementations utilizing Java, external databases, and Servlets.</p>
+                        <a href="https://github.com/Hawi-T" target="_blank" style="color: #764ba2; text-decoration: none;">View on GitHub →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../lab-practice/web1.html">Web Lab 1</a></li>
+                    <li><a href="../lab-practice/web2.html">Web Lab 2</a></li>
+                    <li><a href="skills.html">Technical Skills</a></li>
+                    <li><a href="education.html">Education Journey</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hawi Taye. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>

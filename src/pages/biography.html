@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biography - Hawi Taye</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Hawi Taye</div>
+            <ul class="nav-links" id="navLinks">
+            </ul>
+            <div class="hamburger" id="hamburger">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="page-content">
+            <h1 class="page-title">My Biography</h1>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Early Life - Woliso, Oromia</h3>
+                        <p>I was born into a community defined by love and harmony in Woliso. Growing up in a city known for its diverse and peaceful spirit, I was raised with strong values by my parents, Birke Beji and Taye Gudisa. This upbringing in such a vibrant environment shaped my perspective on collaboration and community from an early age.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Elementary Education</h3>
+                        <p>My academic journey began at Micro Business School, where I built my foundational knowledge. I successfully completed my primary education there, finishing Grade 8 with a focus on discipline and a growing curiosity for learning.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>High School - Transition</h3>
+                        <p>I attended Dejazmach Gerasu Dhuki Secondary School for Grade 9, where I began my high school transition and started developing stronger analytical skills to prepare for advanced studies.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>High School - Everest Youth Academy</h3>
+                        <p>For Grades 10–12, I moved to Everest Youth Academy in the Furi sub-city. It was here that I completed my high school journey, graduating with the academic standing required to pursue my passion for technology at the university level.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>University (2023 - 2026) - ASTU</h3>
+                        <p>In 2023, I joined Adama Science and Technology University (ASTU) to pursue a degree in Software Engineering. Currently in my third year, I have expanded my academic studies into high-impact practical experience.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Software Engineering & Cybersecurity</h3>
+                        <p>As an active member of the CSEC ASTU community, I specialize in Frontend Development with React and Web Penetration Testing. Beyond the classroom, I am a dedicated frontend developer with a solid foundation in OOP and Python. I am a dedicated problem-solver who has refined my technical edge through Hackathons, CTFs, and Hack The Box meetups. My mission at ASTU is to bridge the gap between development and security, building software that is both scalable and resilient.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Back to Home</a></li>
+                    <li><a href="projects.html">My Projects</a></li>
+                    <li><a href="skills.html">Technical Skills</a></li>
+                    <li><a href="education.html">Education Journey</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="multimedia.html">Media Gallery</a></li>
+                    <li><a href="practice.html">Practice Work</a></li>
+                <li><a href="../lab-practice/web1.html">Web Lab 1</a></li>
+                    <li><a href="../lab-practice/web2.html">Web Lab 2</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="mailto:hawi.taye@astu.edu.et">Email: hawi.taye@astu.edu.et</a></li>
+                    <li><a href="https://github.com/Hawi-T" target="_blank">GitHub</a></li>
+                    <li><a href="#" target="_blank">LinkedIn</a></li>
+                    <li><a href="#" target="_blank">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hawi Taye. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

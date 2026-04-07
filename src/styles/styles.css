@@ -1,0 +1,70 @@
+/* --- ONLY TOUCHING THE HERO SECTION --- */
+
+.hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.hero-content {
+    text-align: center;
+    display: flex;
+    /* Added to stack items */
+    flex-direction: column;
+    /* Stacks items vertically */
+    align-items: center;
+    /* Centers items horizontally */
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    /* Made equal for a perfect circle */
+    border-radius: 50%;
+    /* Perfect circle */
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+}
+
+.hero-description {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.more-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(238, 90, 36, 0.4);
+
+    /* FIX: Removed absolute positioning so it sits below the text */
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.more-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(238, 90, 36, 0.6);
+}
+
+/* --- I AM NOT TOUCHING ANYTHING BELOW THIS LINE --- */
+/* Your Projects, Skills, and Timeline classes remain exactly as they were */

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawi Taye - Personal Portfolio</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Hawi Taye</div>
+            <ul class="nav-links" id="navLinks">
+            </ul>
+            <div class="hamburger" id="hamburger">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <img src="https://ui-avatars.com/api/?name=Hawi+Taye&background=8b4789&color=fff&size=200" alt="Hawi Taye" class="profile-image">
+                
+                <div class="hero-description">
+                    <p>🔒 Cybersecurity Enthusiast & Software Engineer | 🌐 Frontend Developer (React ) | 🎯 Dedicated problem-solver specializing in Web Penetration Testing, CTFs, and building secure, scalable applications.</p>
+                </div>
+
+                <a href="biography.html" class="more-btn" style="text-decoration: none; display: inline-block;">
+                    Read More About Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="biography.html">Full Biography</a></li>
+                    <li><a href="projects.html">My Projects</a></li>
+                    <li><a href="skills.html">Technical Skills</a></li>
+                    <li><a href="education.html">Education Journey</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="multimedia.html">Media Gallery</a></li>
+                    <li><a href="practice.html">Practice Work</a></li>
+                <li><a href="../lab-practice/web1.html">Web Lab 1</a></li>
+                    <li><a href="../lab-practice/web2.html">Web Lab 2</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="mailto:hawi.taye@astu.edu.et">Email: hawi.taye@astu.edu.et</a></li>
+                    <li><a href="https://github.com/Hawi-T" target="_blank">GitHub: @Hawi-T</a></li>
+                    <li><a href="https://github.com/Hawi-T" target="_blank">Portfolio: github.com/Hawi-T</a></li>
+                    <li><a href="#" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Other Pages</h3>
+                <ul>
+                    <li><a href="../lab-practice/web3.html">Web Lab 3</a></li>
+                    <li><a href="../lab-practice/web4.html">Web Lab 4</a></li>
+                    <li><a href="../lab-practice/web5.html">Web Lab 5</a></li>
+                    <li><a href="../lab-practice/web6.html">Web Lab 6</a></li>
+                    <li><a href="../lab-practice/web7.html">Web Lab 7</a></li>
+                    <li><a href="../lab-practice/web8.html">Web Lab 8</a></li>
+                    <li><a href="../lab-practice/web9.html">Web Lab 9</a></li>
+                    <li><a href="../lab-practice/web10.html">Web Lab 10</a></li>
+                    <li><a href="../lab-practice/web11.html">Web Lab 11</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hawi Taye. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
